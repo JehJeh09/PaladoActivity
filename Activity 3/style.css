@@ -1,0 +1,154 @@
+/* --- ISCC THEME VARIABLES --- */
+:root {
+    /* Core Brand Colors */
+    --iscc-green: #005c35;   /* Deep professional green */
+    --iscc-gold: #f9a825;    /* Warm academic gold/yellow */
+    
+    /* Tints and Shades */
+    --iscc-green-light: #e8f5e9;
+    --iscc-gold-light: #fff8e1;
+    
+    /* Backgrounds & Text */
+    --bg-body: #f4f6f8;
+    --text-dark: #2c3e50;
+    --text-muted: #7f8c8d;
+}
+
+body {
+    background-color: var(--bg-body);
+    font-family: 'Poppins', sans-serif; /* Modern, clean font */
+    color: var(--text-dark);
+}
+
+/* --- HEADER DESIGN --- */
+.iscc-header {
+    background: linear-gradient(135deg, var(--iscc-green), #004d2c);
+    border-bottom: 3px solid var(--iscc-gold);
+}
+
+.iscc-logo-box {
+    width: 50px;
+    height: 50px;
+    background: white;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--iscc-green);
+    font-size: 24px;
+    border: 2px solid var(--iscc-gold);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.text-gold { color: var(--iscc-gold) !important; }
+.text-iscc-green { color: var(--iscc-green) !important; }
+.bg-gold { background-color: var(--iscc-gold) !important; }
+
+/* --- BUTTONS & INPUTS --- */
+.btn-iscc-primary {
+    background-color: var(--iscc-green);
+    color: white;
+    border: 2px solid transparent;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-iscc-primary:hover {
+    background-color: #004d2c;
+    color: var(--iscc-gold);
+    border-color: var(--iscc-gold);
+    box-shadow: 0 5px 15px rgba(0, 92, 53, 0.3) !important;
+}
+
+.btn-outline-iscc {
+    color: var(--iscc-green);
+    border-color: var(--iscc-green);
+    font-weight: 600;
+}
+
+.btn-outline-iscc:hover {
+    background-color: var(--iscc-green-light);
+    color: var(--iscc-green);
+    border-color: var(--iscc-gold);
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: var(--iscc-green);
+    box-shadow: 0 0 0 4px rgba(0, 92, 53, 0.15);
+}
+
+.search-group .input-group-text { color: var(--iscc-green); }
+
+/* --- CARD & TABLE --- */
+.main-card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.iscc-card-header {
+    border-bottom: 2px solid var(--iscc-green-light);
+}
+
+.table-light-iscc th {
+    background-color: var(--iscc-green-light) !important;
+    color: var(--iscc-green);
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+    font-weight: 700;
+    padding: 15px 10px;
+}
+
+.table-hover tbody tr:hover {
+    background-color: var(--iscc-gold-light); /* Subtle yellow tint on hover */
+}
+
+/* --- STUDENT ELEMENTS --- */
+.student-id-badge {
+    font-family: 'Consolas', monospace;
+    color: var(--iscc-green);
+    background: var(--iscc-green-light);
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-weight: 700;
+    border: 1px solid rgba(0, 92, 53, 0.2);
+}
+
+.iscc-avatar {
+    width: 45px;
+    height: 45px;
+    background: linear-gradient(135deg, var(--iscc-green), #007a47);
+    color: var(--iscc-gold);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 16px;
+    border: 3px solid white;
+    box-shadow: 0 3px 5px rgba(0,0,0,0.1);
+}
+
+/* --- MODAL & BADGES --- */
+.iscc-modal-header {
+    background: linear-gradient(135deg, var(--iscc-green), #004d2c);
+    border-bottom: 3px solid var(--iscc-gold);
+}
+
+.badge-course {
+    background: white;
+    color: var(--iscc-green);
+    border: 1px solid var(--iscc-green);
+    font-weight: 600;
+}
+
+/* Active/Dropped Badges */
+.badge-active { background: #d1e7dd; color: #0f5132; border: 1px solid #badbcc; }
+.badge-dropped { background: #f8d7da; color: #842029; border: 1px solid #f5c2c7; }
+
+/* Action Buttons in Table */
+.btn-action-edit { color: var(--iscc-green); background: var(--iscc-green-light); border: none; }
+.btn-action-edit:hover { background: var(--iscc-green); color: var(--iscc-gold); }
+.btn-action-delete { color: #dc3545; background: #fee2e2; border: none; }
+.btn-action-delete:hover { background: #dc3545; color: white; }
